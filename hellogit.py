@@ -1,2 +1,1 @@
-print ("Hello Git!")
-print ("Que tal el curso de Git?")
+print ("new hora estoy editando el fichero")
